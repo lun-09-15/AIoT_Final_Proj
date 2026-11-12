@@ -132,6 +132,35 @@ flowchart TD
 
 文獻原文與排版檢查資料分別保存在本機的 `references/` 與 `tmp/`，不納入版本控制。研究文件保留引用資訊，方便依原始出處查核。
 
+## Spec-Driven Development（OpenSpec）
+
+本專案以 [OpenSpec](https://github.com/Fission-AI/OpenSpec) 管理需求與設計：先寫規格、再實作、完成後封存。
+
+| 位置 | 內容 |
+|---|---|
+| [openspec/config.yaml](openspec/config.yaml) | 專案背景與各 artifact 撰寫規則 |
+| [openspec/changes/build-energy-detective-agent/](openspec/changes/build-energy-detective-agent/) | 由 DESIGN.md 轉換：proposal、11 項 capability specs、design（D1–D9）、tasks |
+| [openspec/changes/refactor-proposal-narrative/](openspec/changes/refactor-proposal-narrative/) | 本次 Proposal 敘事重構（A–F、Introduction、Related Work） |
+| [docs/11_core_framework.md](docs/11_core_framework.md) | A–F、5 Cores、3 Trade-offs、10 Details 與追溯表 |
+
+```bash
+npm install -g @fission-ai/openspec@2.0.0
+```
+
+```bash
+openspec list
+```
+
+```bash
+openspec validate --all --strict
+```
+
+```bash
+openspec show build-energy-detective-agent
+```
+
+工作流程：`/openspec-propose`（建立 change）→ `/openspec-apply-change`（依 tasks 實作）→ `/openspec-archive-change`（併入 `openspec/specs/`）。
+
 ## 開發進度與後續工作
 
 已整理完成的內容包括問題定義、文獻與領域知識、架構與模組責任、分析方法、流程與虛擬碼，以及評估設計。
