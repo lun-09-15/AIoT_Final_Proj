@@ -1,9 +1,5 @@
 # Energy Detective — DESIGN
 
-> **OpenSpec（2026-11-12）**：本文件已轉換為 spec-driven 工作流程 `openspec/changes/build-energy-detective-agent/`——
-> `proposal.md`（Why／What）、`specs/*/spec.md`（11 項能力的 SHALL 需求與 WHEN/THEN 情境）、`design.md`（決策 D1–D9 與取捨）、`tasks.md`（實作清單）。
-> 本檔保留為人類閱讀用總覽；需求或設計有變動時，先改 OpenSpec change，再同步本檔。研究骨架見 `docs/11_core_framework.md`。
-
 **階段：Proposal設計文件初版。**使用者已確認架構、方法、流程、虛擬碼及知識初稿；目前有研究與技術設計文件，尚無可執行應用、模型訓練或實驗結果。技術方向為雲端LLM API與Streamlit，供應商及固定模型版本尚未選定。
 
 本文件將持續維護，期末再補實際程式對應、執行方式與結果，不將設計名稱誤寫成已存在模組。
